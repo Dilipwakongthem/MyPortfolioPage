@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <rect width="32" height="32" rx="7" fill="#101624"/>
+  <rect x=".5" y=".5" width="31" height="31" rx="6.5" fill="none" stroke="#2b3550"/>
+  <g transform="translate(0 1) scale(2)">
+    <!-- big coin -->
+    <rect x="7" y="2" width="5" height="1" fill="#ffcc33"/>
+    <rect x="6" y="3" width="7" height="1" fill="#ffcc33"/>
+    <rect x="5" y="4" width="9" height="4" fill="#ffcc33"/>
+    <rect x="6" y="8" width="7" height="1" fill="#c98f00"/>
+    <rect x="7" y="9" width="5" height="1" fill="#c98f00"/>
+    <rect x="13" y="5" width="1" height="3" fill="#c98f00"/>
+    <rect x="7" y="4" width="5" height="3" fill="#e0a800"/>
+    <rect x="6" y="4" width="1" height="1" fill="#fff1b0"/>
+    <rect x="7" y="3" width="1" height="1" fill="#fff1b0"/>
+    <!-- coin stack -->
+    <rect x="3" y="9" width="6" height="1" fill="#ffcc33"/>
+    <rect x="2" y="10" width="8" height="1" fill="#c98f00"/>
+    <rect x="3" y="11" width="6" height="1" fill="#ffcc33"/>
+    <rect x="2" y="12" width="8" height="1" fill="#c98f00"/>
+    <rect x="3" y="13" width="6" height="1" fill="#ffcc33"/>
+    <rect x="2" y="14" width="8" height="1" fill="#c98f00"/>
+    <!-- rising bars -->
+    <rect x="11" y="12" width="1" height="3" fill="#3ddc84"/>
+    <rect x="13" y="10" width="1" height="5" fill="#3ddc84"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+.claude/
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+assets/games/_originals/

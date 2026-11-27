@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <rect width="32" height="32" rx="7" fill="#101624"/>
+  <rect x=".5" y=".5" width="31" height="31" rx="6.5" fill="none" stroke="#2b3550"/>
+  <g transform="translate(1 1) scale(2)">
+    <!-- lens ring -->
+    <rect x="5" y="2" width="5" height="1" fill="#cfd6e6"/>
+    <rect x="4" y="3" width="7" height="1" fill="#cfd6e6"/>
+    <rect x="3" y="4" width="9" height="5" fill="#cfd6e6"/>
+    <rect x="4" y="9" width="7" height="1" fill="#cfd6e6"/>
+    <rect x="5" y="10" width="5" height="1" fill="#cfd6e6"/>
+    <!-- glass -->
+    <rect x="5" y="4" width="5" height="1" fill="#1b5f7a"/>
+    <rect x="4" y="5" width="7" height="3" fill="#1b5f7a"/>
+    <rect x="5" y="8" width="5" height="1" fill="#1b5f7a"/>
+    <rect x="5" y="5" width="1" height="1" fill="#ffffff"/>
+    <rect x="6" y="4" width="1" height="1" fill="#9be7ff"/>
+    <!-- clue -->
+    <rect x="7" y="6" width="2" height="2" fill="#ff5a5a"/>
+    <!-- handle -->
+    <rect x="10" y="10" width="2" height="2" fill="#8a5a2b"/>
+    <rect x="11" y="11" width="2" height="2" fill="#a86d34"/>
+    <rect x="12" y="12" width="2" height="2" fill="#8a5a2b"/>
+    <rect x="13" y="13" width="1" height="1" fill="#a86d34"/>
+  </g>
+</svg>

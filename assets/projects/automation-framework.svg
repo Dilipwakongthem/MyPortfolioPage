@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <rect width="32" height="32" rx="7" fill="#101624"/>
+  <rect x=".5" y=".5" width="31" height="31" rx="6.5" fill="none" stroke="#2b3550"/>
+  <g transform="translate(0 0) scale(2)">
+    <!-- terminal window -->
+    <rect x="2" y="3" width="12" height="10" fill="#cfd6e6"/>
+    <rect x="3" y="5" width="10" height="7" fill="#0b0d14"/>
+    <rect x="3" y="4" width="1" height="1" fill="#ff5a5a"/>
+    <rect x="5" y="4" width="1" height="1" fill="#ffcc33"/>
+    <rect x="7" y="4" width="1" height="1" fill="#3ddc84"/>
+    <!-- prompt > -->
+    <rect x="4" y="6" width="1" height="1" fill="#52d6ff"/>
+    <rect x="5" y="7" width="1" height="1" fill="#52d6ff"/>
+    <rect x="4" y="8" width="1" height="1" fill="#52d6ff"/>
+    <!-- check mark -->
+    <rect x="7" y="9" width="1" height="1" fill="#3ddc84"/>
+    <rect x="8" y="10" width="1" height="1" fill="#3ddc84"/>
+    <rect x="9" y="9" width="1" height="1" fill="#3ddc84"/>
+    <rect x="10" y="8" width="1" height="1" fill="#3ddc84"/>
+    <rect x="11" y="7" width="1" height="1" fill="#3ddc84"/>
+  </g>
+</svg>
